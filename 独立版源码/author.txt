@@ -1,0 +1,7 @@
+# 六吨工具箱 · 作者信息（开源仓库里保留明文；发行包会被加密成 author.dat）
+name=LIUsharkbee
+alias=六吨
+repo=https://github.com/LIUsharkbee/liudun-toolbox
+year=2026
+edition=六吨工具箱
+sig=LIUsharkbee-2026-LD1

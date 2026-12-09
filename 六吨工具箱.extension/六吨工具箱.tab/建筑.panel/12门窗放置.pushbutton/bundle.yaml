@@ -1,0 +1,4 @@
+title: 门窗放置
+tooltip: 六吨工具箱 · 读 CAD 图纸里的门窗编号（M0821 / C1215 这类），按编号匹配类型并在最近的墙上放置；可设窗台高与顶高
+author: 六吨
+min_revit_version: 2020
